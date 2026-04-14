@@ -1,3 +1,4 @@
+
 # Zeno Phases 2-4 Complete Build Summary
 
 **Completion Date**: April 10, 2026  
@@ -64,7 +65,7 @@
 
 ```env
 # Claude API Key (required for Claude)
-ANTHROPIC_API_KEY=YOUR_API_KEY_HERE
+ANTHROPIC_API_KEY=your_api_key_here  # Get from https://console.anthropic.com
 
 # Ollama Settings (for local models)
 OLLAMA_BASE_URL=http://localhost:11434
